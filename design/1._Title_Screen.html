@@ -1,0 +1,176 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lantern Keeper — Title Screen</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="837a3bffeb97c669===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest': '#172820',
+        'emerald-canopy': '#274A34',
+        'moss-leaf': '#628B4A',
+        'sage-fern': '#8A9C62',
+        'earthy-bark': '#76543F',
+        'lantern-gold': '#FFC85A',
+        'warm-glow': '#FFE6A0',
+        'spirit-cyan': '#73C9C7',
+        'primary': '#A9D0B3',
+        'on-primary': '#133722',
+        'primary-container': '#274A34',
+        'on-primary-container': '#D2FBDC',
+        'secondary': '#F4BE51',
+        'on-secondary': '#271900',
+        'secondary-container': '#FFC85A',
+        'on-secondary-container': '#271900',
+        'tertiary': '#7FD5D3',
+        'on-tertiary': '#003736',
+        'tertiary-container': '#004B4A',
+        'on-tertiary-container': '#AEFFFD',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#06170F',
+        'on-background': '#D3E7DB',
+        'surface': '#0E1F17',
+        'surface-dim': '#06170F',
+        'surface-bright': '#2C3D34',
+        'surface-container-lowest': '#02110A',
+        'surface-container-low': '#12231B',
+        'surface-container': '#172820',
+        'surface-container-high': '#1C2D25',
+        'surface-container-highest': '#273830',
+        'on-surface': '#D3E7DB',
+        'surface-variant': '#2B322D',
+        'on-surface-variant': '#B7CBBF',
+        'outline': '#8C938B',
+        'outline-variant': '#394B41',
+        'inverse-surface': '#D3E7DB',
+        'inverse-on-surface': '#172820',
+        'scrim': '#02110A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'safe-area': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pixelify Sans"', 'sans-serif'],
+        'headline': ['"Pixelify Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'button-press': '80ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=Pixelify+Sans:wght@400..700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-lantern-gold selection:text-on-secondary">
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
+    <!-- Layer 1: Responsive Full-Bleed Forest Scene -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJsztMP_Upba12gEWHWJvO0pcYOZ0xEXnI-6vZDJ_uCmPcRV0TC2OVNJEo8uG0julRIUrrXbW5zLJZJfe7YlqHYCAmngyIcnlzoF58d9K9C_kBj5gmAop4KRpmrrYauYq9yW5uZhcAnagJ8uXfxlM_6DZ5bMgh4YH34esRqTq9p4ideoDWqjUSihVrQXfWSJ9KOFHDBJczeBQI7MFU7wndjZ1uC4wsV0Kl8EGlDBMFfnfrgqAuX0i-w0eIL0I" alt="The Lantern Keeper standing on a mossy stone ledge in an enchanted pixel-art forest" class="w-full h-full object-cover object-center" data-stitch-original-src="00ddc66a3f40fdec===../../images/title_forest_scene.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-background/75 via-transparent to-background/80"></div>
+    </div>
+
+    <!-- Layer 2: Safe-Area Top Utility Bar -->
+    <header class="relative z-10 flex items-center justify-between px-safe-area pt-gutter-lg">
+      <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-surface-container/85 border border-outline-variant">
+        <span class="material-symbols-outlined text-spirit-cyan" aria-hidden="true">auto_awesome</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Offline Adventure</span>
+      </div>
+
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Audio settings" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-high/90 text-on-surface border-2 border-outline-variant hover:border-lantern-gold hover:text-warm-glow active:translate-y-0.5 transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+        <span class="material-symbols-outlined">volume_up</span>
+      </button>
+    </header>
+
+    <!-- Layer 3: Title Emblem & Primary Start Action -->
+    <main class="relative z-10 flex-1 flex flex-col items-center justify-center px-safe-area pb-gutter-xl text-center">
+      <div class="max-w-3xl flex flex-col items-center gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container/90 border border-lantern-gold/60">
+          <span class="material-symbols-outlined text-lantern-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flare</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-warm-glow">Three Lost Sources of Light</span>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-warm-glow tracking-wider drop-shadow-[0_6px_0_#02110A]">
+          THE LANTERN KEEPER
+        </h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface max-w-prose bg-surface-container/75 px-gutter-lg py-gutter-sm rounded border border-outline-variant/60 text-pretty">
+          Guide the forest spirit through hidden paths and restore the ancient light.
+        </p>
+
+        <div class="mt-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-md px-section py-gutter-md rounded bg-secondary-container text-on-secondary-container border-2 border-warm-glow font-label shadow-[0_6px_0_#271900] hover:bg-warm-glow active:translate-y-0.5 transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg">Start</span>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Layer 4: Minimal Safe-Area Footer -->
+    <footer class="relative z-10 flex items-center justify-between px-safe-area pb-gutter-lg">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant bg-surface-container/80 px-gutter-sm py-gutter-xs rounded">
+        15 Levels • 3 Forest Regions
+      </span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant bg-surface-container/80 px-gutter-sm py-gutter-xs rounded">
+        Tap Start to Begin
+      </span>
+    </footer>
+  </div>
+
+
+</body></html>

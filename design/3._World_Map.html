@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lantern Keeper — World Map</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="837a3bffeb97c669===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest': '#172820',
+        'emerald-canopy': '#274A34',
+        'moss-leaf': '#628B4A',
+        'sage-fern': '#8A9C62',
+        'earthy-bark': '#76543F',
+        'lantern-gold': '#FFC85A',
+        'warm-glow': '#FFE6A0',
+        'spirit-cyan': '#73C9C7',
+        'primary': '#A9D0B3',
+        'on-primary': '#133722',
+        'primary-container': '#274A34',
+        'on-primary-container': '#D2FBDC',
+        'secondary': '#F4BE51',
+        'on-secondary': '#271900',
+        'secondary-container': '#FFC85A',
+        'on-secondary-container': '#271900',
+        'tertiary': '#7FD5D3',
+        'on-tertiary': '#003736',
+        'tertiary-container': '#004B4A',
+        'on-tertiary-container': '#AEFFFD',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#06170F',
+        'on-background': '#D3E7DB',
+        'surface': '#0E1F17',
+        'surface-dim': '#06170F',
+        'surface-bright': '#2C3D34',
+        'surface-container-lowest': '#02110A',
+        'surface-container-low': '#12231B',
+        'surface-container': '#172820',
+        'surface-container-high': '#1C2D25',
+        'surface-container-highest': '#273830',
+        'on-surface': '#D3E7DB',
+        'surface-variant': '#2B322D',
+        'on-surface-variant': '#B7CBBF',
+        'outline': '#8C938B',
+        'outline-variant': '#394B41',
+        'inverse-surface': '#D3E7DB',
+        'inverse-on-surface': '#172820',
+        'scrim': '#02110A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'safe-area': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pixelify Sans"', 'sans-serif'],
+        'headline': ['"Pixelify Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'button-press': '80ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=Pixelify+Sans:wght@400..700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
+    <!-- Layer 1: Illustrated 3-Region World Map Backdrop -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkKB_qQ4H98hLlL5RmJdGtP11gWl_8p2AmuaiImamF_Onj_3aQ8qzcHNXt-W3ORvzG790n6x6ZU1N3iuZp9oCR9xQmhTGMlWhqKBw62P-eEb7OJIhQYvlddIbh0YsSQo4c1qNR2ti56YzUEZHcolQi38iwbu916oouOBJfJ9ipXM3zOUD7Sy4J-nT8ZiVT0DVQ7pgYgYV-IMn8JwwnNXrd7Xfo0curdh6MaFjIbfk0EcZ9ysbePUY7F0n3-Q" alt="Illustrated world map showing Forest Edge, Heart of the Forest, and Ancient Ruins connected by a winding stone trail" class="w-full h-full object-cover object-center" data-stitch-original-src="9eb6cb4c9e57597a===../../images/world_map_regions.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-background/80 via-transparent to-background/90"></div>
+    </div>
+
+    <!-- Layer 2: Top Safe-Area Navigation & Progress -->
+    <header class="relative z-10 flex items-center justify-between px-safe-area pt-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Main Menu" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-high/90 text-on-surface border-2 border-outline-variant hover:border-lantern-gold active:translate-y-0.5 transition-transform duration-button-press">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-warm-glow">World Map</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Select a region and level</p>
+        </div>
+      </div>
+
+      <div class="inline-flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-surface-container/95 border-2 border-outline-variant shadow-[0_4px_0_#02110A]">
+        <span class="material-symbols-outlined text-lantern-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flare</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">1 / 3 Light Sources</span>
+      </div>
+    </header>
+
+    <!-- Layer 3: Connected 3 Regions & 15 Level Nodes (5 per Region) -->
+    <main class="relative z-10 flex-1 flex items-center justify-center px-safe-area py-gutter-md">
+      <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center">
+        <!-- Region 1: Forest Edge (Levels 1-5) -->
+        <section aria-label="Forest Edge" class="rounded-lg bg-surface-container/90 border-2 border-moss-leaf p-gutter-lg shadow-[0_6px_0_#02110A] flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-sage-fern">Region 1</span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-warm-glow">Forest Edge</h2>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-secondary-container/20 border border-lantern-gold">
+              <span class="material-symbols-outlined text-lantern-gold text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flare</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-glow">Restored</span>
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-xs py-gutter-sm">
+            <button type="button" aria-label="Level 1 Completed" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container border-2 border-warm-glow font-label text-label-md shadow-[0_3px_0_#02110A]">1</button>
+            <div class="h-1 flex-1 bg-lantern-gold rounded-full"></div>
+            <button type="button" aria-label="Level 2 Completed" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container border-2 border-warm-glow font-label text-label-md shadow-[0_3px_0_#02110A]">2</button>
+            <div class="h-1 flex-1 bg-lantern-gold rounded-full"></div>
+            <button type="button" aria-label="Level 3 Completed" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container border-2 border-warm-glow font-label text-label-md shadow-[0_3px_0_#02110A]">3</button>
+            <div class="h-1 flex-1 bg-lantern-gold rounded-full"></div>
+            <button type="button" aria-label="Level 4 Completed" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container border-2 border-warm-glow font-label text-label-md shadow-[0_3px_0_#02110A]">4</button>
+            <div class="h-1 flex-1 bg-lantern-gold rounded-full"></div>
+            <button type="button" aria-label="Level 5 Completed" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container border-2 border-warm-glow font-label text-label-md shadow-[0_3px_0_#02110A]">5</button>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Levels 1–5 • All Complete</p>
+        </section>
+
+        <!-- Region 2: Heart of the Forest (Levels 6-10) -->
+        <section aria-label="Heart of the Forest" class="rounded-lg bg-surface-container/95 border-2 border-lantern-gold p-gutter-lg shadow-[0_6px_0_#02110A] flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-lantern-gold">Region 2 • Active</span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-warm-glow">Heart of the Forest</h2>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-highest border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-label-md" aria-hidden="true">flare</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Seeking</span>
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-xs py-gutter-sm">
+            <button type="button" aria-label="Level 6 Completed" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container border-2 border-warm-glow font-label text-label-md shadow-[0_3px_0_#02110A]">6</button>
+            <div class="h-1 flex-1 bg-lantern-gold rounded-full"></div>
+            <button type="button" aria-label="Level 7 Current" class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container border-2 border-warm-glow font-label text-label-lg shadow-[0_4px_0_#271900] ring-4 ring-lantern-gold/30">7</button>
+            <div class="h-1 flex-1 bg-outline-variant rounded-full"></div>
+            <button type="button" disabled aria-label="Level 8 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-70">8</button>
+            <div class="h-1 flex-1 bg-outline-variant rounded-full"></div>
+            <button type="button" disabled aria-label="Level 9 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-70">9</button>
+            <div class="h-1 flex-1 bg-outline-variant rounded-full"></div>
+            <button type="button" disabled aria-label="Level 10 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-70">10</button>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Levels 6–10 • Current: Level 7</p>
+        </section>
+
+        <!-- Region 3: Ancient Ruins (Levels 11-15) -->
+        <section aria-label="Ancient Ruins" class="rounded-lg bg-surface-container/90 border-2 border-outline-variant p-gutter-lg shadow-[0_6px_0_#02110A] flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-spirit-cyan">Region 3</span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Ancient Ruins</h2>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant">
+              <span class="material-symbols-outlined text-outline text-label-md" aria-hidden="true">lock</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline">Locked</span>
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-xs py-gutter-sm">
+            <button type="button" disabled aria-label="Level 11 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-60">11</button>
+            <div class="h-1 flex-1 bg-outline-variant/60 rounded-full"></div>
+            <button type="button" disabled aria-label="Level 12 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-60">12</button>
+            <div class="h-1 flex-1 bg-outline-variant/60 rounded-full"></div>
+            <button type="button" disabled aria-label="Level 13 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-60">13</button>
+            <div class="h-1 flex-1 bg-outline-variant/60 rounded-full"></div>
+            <button type="button" disabled aria-label="Level 14 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-60">14</button>
+            <div class="h-1 flex-1 bg-outline-variant/60 rounded-full"></div>
+            <button type="button" disabled aria-label="Level 15 Locked" class="w-11 h-11 rounded-full bg-surface-container-lowest text-outline border-2 border-outline-variant font-label text-label-md opacity-60">15</button>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Levels 11–15 • Unlock Region 2</p>
+        </section>
+      </div>
+    </main>
+
+    <!-- Layer 4: Selected Level Launch Bar -->
+    <footer class="relative z-10 flex items-center justify-between gap-gutter-lg px-safe-area py-gutter-md bg-surface-container-lowest/95 border-t-2 border-outline-variant">
+      <div class="flex items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-lantern-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+        <div>
+          <p data-design-text-token="title-md" class="font-body text-title-md text-warm-glow">Level 7: Whispering Falls</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Heart of the Forest • Connected Trail 1 → 15</p>
+        </div>
+      </div>
+
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-secondary-container text-on-secondary-container border-2 border-warm-glow font-label shadow-[0_4px_0_#271900] hover:bg-warm-glow active:translate-y-0.5 transition-transform duration-button-press">
+        <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">Enter Level 7</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>

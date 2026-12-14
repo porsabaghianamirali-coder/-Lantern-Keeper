@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lantern Keeper — Gameplay Screen</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="837a3bffeb97c669===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest': '#172820',
+        'emerald-canopy': '#274A34',
+        'moss-leaf': '#628B4A',
+        'sage-fern': '#8A9C62',
+        'earthy-bark': '#76543F',
+        'lantern-gold': '#FFC85A',
+        'warm-glow': '#FFE6A0',
+        'spirit-cyan': '#73C9C7',
+        'primary': '#A9D0B3',
+        'on-primary': '#133722',
+        'primary-container': '#274A34',
+        'on-primary-container': '#D2FBDC',
+        'secondary': '#F4BE51',
+        'on-secondary': '#271900',
+        'secondary-container': '#FFC85A',
+        'on-secondary-container': '#271900',
+        'tertiary': '#7FD5D3',
+        'on-tertiary': '#003736',
+        'tertiary-container': '#004B4A',
+        'on-tertiary-container': '#AEFFFD',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#06170F',
+        'on-background': '#D3E7DB',
+        'surface': '#0E1F17',
+        'surface-dim': '#06170F',
+        'surface-bright': '#2C3D34',
+        'surface-container-lowest': '#02110A',
+        'surface-container-low': '#12231B',
+        'surface-container': '#172820',
+        'surface-container-high': '#1C2D25',
+        'surface-container-highest': '#273830',
+        'on-surface': '#D3E7DB',
+        'surface-variant': '#2B322D',
+        'on-surface-variant': '#B7CBBF',
+        'outline': '#8C938B',
+        'outline-variant': '#394B41',
+        'inverse-surface': '#D3E7DB',
+        'inverse-on-surface': '#172820',
+        'scrim': '#02110A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'safe-area': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pixelify Sans"', 'sans-serif'],
+        'headline': ['"Pixelify Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'button-press': '80ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=Pixelify+Sans:wght@400..700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased select-none">
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
+    <!-- LAYER 1: 2D Game Rendering Layer (Side-View Platformer Scene) -->
+    <div id="game-scene-layer" class="absolute inset-0 z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwpW4wORjkRNCgQTgoXs_sVUq4Na1NZ_uhsuDJkLeHFAXK3Fs31fhCT6oVBfLYz4bDyST9WE4kyWJowTqicpOxwqxduTqzPmXdCzuE-8uEp5Qpacs7HFtBBSRc2PPjyb2KDXMnnGYv-D3AjeblJFy-qAoDVm8EUSBtFQ6iEPbyTjZ0TIRWvUm2puotqtfNXQlQwU2XYoC08V5GBhFp7bVYt9vom9si92z1PkILX3Ib6x74Doqmpnn0alIhJA8-yQ" alt="Side-view pixel-art platformer scene with the forest spirit revealing a hidden golden platform with the lantern" class="w-full h-full object-cover object-center" data-stitch-original-src="34385944f31b1393===../../images/gameplay_scene_clean.jpg">
+      <!-- Separate Collectible Light-Source Orb Entity in the Game Scene -->
+      <div class="absolute right-[18%] top-[24%] flex flex-col items-center pointer-events-none" aria-hidden="true">
+        <div class="w-10 h-10 rounded-full bg-lantern-gold/30 border-2 border-warm-glow flex items-center justify-center shadow-[0_0_20px_#FFC85A]">
+          <span class="material-symbols-outlined text-warm-glow" style="font-variation-settings: &#39;FILL&#39; 1;">flare</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- LAYER 2: Minimal Gameplay HUD Layer (Safe-Area Top) -->
+    <header id="hud-layer" class="relative z-10 flex items-start justify-between px-safe-area pt-gutter-lg pointer-events-none">
+      <!-- Top-Left: Progress Toward the Three Lost Light Sources -->
+      <div class="pointer-events-auto flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest/80 border-2 border-outline-variant shadow-[0_4px_0_#02110A]">
+        <div class="flex items-center gap-gutter-sm" aria-label="1 of 3 lost light sources restored">
+          <!-- Restored Light Source 1 -->
+          <span class="w-9 h-9 rounded-full bg-secondary-container/25 border-2 border-lantern-gold flex items-center justify-center">
+            <span class="material-symbols-outlined text-lantern-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flare</span>
+          </span>
+          <!-- Uncollected Light Source 2 -->
+          <span class="w-9 h-9 rounded-full bg-surface-container border-2 border-outline-variant flex items-center justify-center">
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">flare</span>
+          </span>
+          <!-- Uncollected Light Source 3 -->
+          <span class="w-9 h-9 rounded-full bg-surface-container border-2 border-outline-variant flex items-center justify-center">
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">flare</span>
+          </span>
+        </div>
+        <div class="h-6 w-px bg-outline-variant"></div>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">1 / 3</span>
+      </div>
+
+      <!-- Top-Right: Unobtrusive Pause Action -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pause game" class="pointer-events-auto inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-high/90 text-on-surface border-2 border-outline-variant hover:border-lantern-gold hover:text-warm-glow active:translate-y-0.5 transition-transform duration-button-press shadow-[0_4px_0_#02110A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+        <span class="material-symbols-outlined">pause</span>
+      </button>
+    </header>
+
+    <!-- LAYER 3: Virtual Touch Controls Layer (Exactly 4 Thumb-Friendly Buttons in Safe Areas) -->
+    <footer id="touch-controls-layer" class="relative z-10 flex items-end justify-between px-safe-area pb-safe-area pointer-events-none">
+      <!-- Lower-Left Safe Area: Left & Right Movement -->
+      <div class="pointer-events-auto flex items-center gap-gutter-lg" role="group" aria-label="Movement controls">
+        <button type="button" aria-label="Move Left" class="w-20 h-20 rounded-full bg-surface-container-lowest/75 border-2 border-on-surface/50 text-on-surface flex items-center justify-center shadow-[0_4px_0_#02110A] active:translate-y-0.5 active:border-warm-glow transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <button type="button" aria-label="Move Right" class="w-20 h-20 rounded-full bg-surface-container-lowest/75 border-2 border-on-surface/50 text-on-surface flex items-center justify-center shadow-[0_4px_0_#02110A] active:translate-y-0.5 active:border-warm-glow transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+
+      <!-- Lower-Right Safe Area: Jump & Activate Lantern -->
+      <div class="pointer-events-auto flex items-center gap-gutter-lg" role="group" aria-label="Action controls">
+        <button type="button" aria-label="Jump" class="w-20 h-20 rounded-full bg-surface-container-lowest/75 border-2 border-on-surface/50 text-on-surface flex items-center justify-center shadow-[0_4px_0_#02110A] active:translate-y-0.5 active:border-warm-glow transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">arrow_upward</span>
+        </button>
+
+        <button type="button" aria-label="Activate Lantern" class="w-20 h-20 rounded-full bg-surface-container-lowest/85 border-2 border-lantern-gold text-warm-glow flex items-center justify-center shadow-[0_4px_0_#271900] ring-4 ring-lantern-gold/25 active:translate-y-0.5 transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+          <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">light</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

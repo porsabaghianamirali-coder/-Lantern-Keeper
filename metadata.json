@@ -1,0 +1,6 @@
+{
+  "name": "Lantern Keeper",
+  "description": "A dark-forest 2D pixel-art platformer where a forest spirit guides a golden lantern across 15 levels and 3 forest regions to restore the three lost sources of light.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

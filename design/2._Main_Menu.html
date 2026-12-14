@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lantern Keeper — Main Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="837a3bffeb97c669===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest': '#172820',
+        'emerald-canopy': '#274A34',
+        'moss-leaf': '#628B4A',
+        'sage-fern': '#8A9C62',
+        'earthy-bark': '#76543F',
+        'lantern-gold': '#FFC85A',
+        'warm-glow': '#FFE6A0',
+        'spirit-cyan': '#73C9C7',
+        'primary': '#A9D0B3',
+        'on-primary': '#133722',
+        'primary-container': '#274A34',
+        'on-primary-container': '#D2FBDC',
+        'secondary': '#F4BE51',
+        'on-secondary': '#271900',
+        'secondary-container': '#FFC85A',
+        'on-secondary-container': '#271900',
+        'tertiary': '#7FD5D3',
+        'on-tertiary': '#003736',
+        'tertiary-container': '#004B4A',
+        'on-tertiary-container': '#AEFFFD',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#06170F',
+        'on-background': '#D3E7DB',
+        'surface': '#0E1F17',
+        'surface-dim': '#06170F',
+        'surface-bright': '#2C3D34',
+        'surface-container-lowest': '#02110A',
+        'surface-container-low': '#12231B',
+        'surface-container': '#172820',
+        'surface-container-high': '#1C2D25',
+        'surface-container-highest': '#273830',
+        'on-surface': '#D3E7DB',
+        'surface-variant': '#2B322D',
+        'on-surface-variant': '#B7CBBF',
+        'outline': '#8C938B',
+        'outline-variant': '#394B41',
+        'inverse-surface': '#D3E7DB',
+        'inverse-on-surface': '#172820',
+        'scrim': '#02110A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'safe-area': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pixelify Sans"', 'sans-serif'],
+        'headline': ['"Pixelify Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'button-press': '80ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=Pixelify+Sans:wght@400..700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
+    <!-- Layer 1: Forest Canopy Backdrop -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwrcLNN8WHR1S4D83lHTPNT-6a_sod-7QghqDujdOFCnpDgRlIX_Fge1bQF3XicpNwphCKgeuIgtUWhP1ih8kpOgdoPw0Lo4C_4zbnWXcJrGsyy7tOCaJmcRg5285nonWS0AwFS-YLH0Ncq4Xq7C95fwyqGwL7nMkyncp1EBrx9w1Kjl1Oxn_7FQinKG8_dc_iobjwNJL7wSsw1IaMfE12jpDanlx7wgISwf0PMF6_w6qfyAlOPOB8yZQUCaXX" alt="Misty enchanted forest canopy with golden fireflies" class="w-full h-full object-cover object-center" data-stitch-original-src="c414e1c5093eea74===../../images/menu_forest_backdrop.jpg">
+      <div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/70 to-background/45"></div>
+    </div>
+
+    <!-- Layer 2: Header -->
+    <header class="relative z-10 flex items-center justify-between px-safe-area pt-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded bg-secondary-container/20 border-2 border-lantern-gold flex items-center justify-center">
+          <span class="material-symbols-outlined text-lantern-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">light</span>
+        </div>
+        <div>
+          <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-warm-glow">THE LANTERN KEEPER</h1>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Main Menu</p>
+        </div>
+      </div>
+
+      <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-surface-container/90 border border-outline-variant">
+        <span class="material-symbols-outlined text-lantern-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flare</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">1 / 3 Light Sources</span>
+      </div>
+    </header>
+
+    <!-- Layer 3: Two-Column Menu & Hero Showcase -->
+    <main class="relative z-10 flex-1 grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl px-safe-area py-gutter-lg max-w-6xl w-full mx-auto">
+      <!-- Left: Navigation Stack -->
+      <nav aria-label="Main menu" class="md:col-span-6 flex flex-col gap-gutter-md max-w-md w-full">
+        <!-- Primary Action: Play -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full flex items-center justify-between px-gutter-lg py-gutter-md rounded bg-secondary-container text-on-secondary-container border-2 border-warm-glow font-label shadow-[0_6px_0_#271900] hover:bg-warm-glow active:translate-y-0.5 transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+          <span class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md">Play</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Level 4 • Heart of the Forest</span>
+        </button>
+
+        <!-- Secondary Action: World Map -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full flex items-center justify-between px-gutter-lg py-gutter-md rounded bg-primary-container text-on-primary-container border-2 border-moss-leaf font-label shadow-[0_4px_0_#02110A] hover:bg-surface-bright active:translate-y-0.5 transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+          <span class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-spirit-cyan" aria-hidden="true">map</span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg">World Map</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">3 Regions</span>
+        </button>
+
+        <!-- Secondary Action: Settings -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full flex items-center justify-between px-gutter-lg py-gutter-md rounded bg-surface-container-high text-on-surface border-2 border-outline-variant font-label shadow-[0_4px_0_#02110A] hover:border-lantern-gold active:translate-y-0.5 transition-transform duration-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-spirit-cyan">
+          <span class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">settings</span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg">Settings</span>
+          </span>
+          <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </button>
+
+        <!-- Tertiary Row: How to Play & Credits -->
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded bg-surface-container-high text-on-surface border-2 border-outline-variant font-label hover:border-spirit-cyan active:translate-y-0.5 transition-transform duration-button-press">
+            <span class="material-symbols-outlined text-spirit-cyan" aria-hidden="true">help_outline</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Controls</span>
+          </button>
+          <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded bg-surface-container-high text-on-surface border-2 border-outline-variant font-label hover:border-spirit-cyan active:translate-y-0.5 transition-transform duration-button-press">
+            <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">info</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Credits</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Right: Hero Spirit Card -->
+      <aside class="md:col-span-6 flex justify-center md:justify-end">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full max-w-sm rounded-lg bg-surface-container/90 border-2 border-moss-leaf p-gutter-lg shadow-[0_8px_0_#02110A] flex flex-col gap-gutter-md">
+          <div class="aspect-square w-full overflow-hidden rounded border-2 border-outline-variant bg-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCnRtFMfZmlSUlmfsLSOY_V0g_ST8PD_a169ruGqU1YDonzF0XwBoMvKhi_0CbtBh0kJw_vpFIsRMqw05z_zlp8SWyfBpxuEfObIzieVtltNMyEQbL_RxmbJ9fecUdmYfbvRjvNQo-Bz1JmNMwYix4Db86TZoE6jSC47rPIzY2GbQFnkbMlQDS5Gyig6Vuj92Aldsx5Exg86Q_0OvCjuLEUaIEM8d-NH5VSbN3bE3mZllCFojgniU" alt="The forest spirit holding a glowing golden lantern" class="w-full h-full object-cover" data-stitch-original-src="a89d8649da82b623===../../images/hero_portrait.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-warm-glow">Current Chapter</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Heart of the Forest — Use your lantern to reveal hidden mossy bridges.
+            </p>
+          </div>
+        </article>
+      </aside>
+    </main>
+
+    <!-- Layer 4: Footer -->
+    <footer class="relative z-10 flex items-center justify-between px-safe-area pb-gutter-lg">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+        Single-Player • Offline
+      </span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+        v1.0
+      </span>
+    </footer>
+  </div>
+
+
+</body></html>
